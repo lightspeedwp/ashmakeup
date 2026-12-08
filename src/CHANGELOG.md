@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - **`website-content.md`**: Corrected Berlin arrival date from "2016 — Present" to "2019 — Present" in both section heading and travel destinations table
+- **Build**: Declared the missing `terser` devDependency required by `vite.config.ts` (`minify: 'terser'`), committed `package-lock.json` for reproducible installs, and fixed the stray JSX closing tag in `imports/MakeupPortfolio.tsx`
 
 ---
 

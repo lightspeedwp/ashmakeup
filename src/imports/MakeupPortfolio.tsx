@@ -419,7 +419,7 @@ export default function MakeupPortfolio() {
                               <p className="absolute font-['Inter:Regular',sans-serif] font-normal leading-[28.8px] left-0 not-italic text-[#374151] text-[18px] top-0 whitespace-nowrap">Specialized knowledge of UV-reactive pigments, application techniques, and dual-lighting design principles.</p>
                             </div>
                           </div>
-                        </BackgroundImage4>
+                        </div>
                       </div>
                     </div>
                   </div>
