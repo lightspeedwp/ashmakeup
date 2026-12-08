@@ -1,29 +1,21 @@
-
-  {
-      "name": "Makeup Portfolio",
-      "version": "0.1.0",
-      "private": true,
-      "dependencies": {
-          "@phosphor-icons/react": "*",
-          "@vitejs/plugin-react": "*",
-          "clsx": "*",
-          "fs": "*",
-          "glob": "*",
-          "lucide-react": "*",
-          "path": "*",
-          "react": "^18.3.1",
-          "react-dom": "^18.3.1",
-          "sharp": "*",
-          "url": "*",
-          "vite": "*"
-      },
-      "devDependencies": {
-          "@types/node": "^20.10.0",
-          "@vitejs/plugin-react-swc": "^3.10.2",
-          "vite": "6.3.5"
-      },
-      "scripts": {
-          "dev": "vite",
-          "build": "vite build"
-      }
+{
+  "name": "ashmakeup",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@vitejs/plugin-react-swc": "^3.10.2",
+    "vite": "6.3.5"
   }
+}
